@@ -749,21 +749,15 @@ TEST_F(TsFileTableQueryByRowTest, TestOffset_Negative) {
     string table_name = "t1";
     int total_rows = 50;
     ASSERT_EQ(write_simple_table_data(table_name, total_rows, test_table_query_by_row_file_path), E_OK);
-// 用例 CPP-TABLE-023：偏移有效
+// 用例 CPP-TABLE-023：偏移无效（offset < 0）
 
     TsFileReader reader;
     ASSERT_EQ(reader.open(test_table_query_by_row_file_path), E_OK);
     ResultSet* result_set = nullptr;
     vector<string> columns = {"tag1", "field1"};
-    // 目前返回 E_OK
-    ASSERT_EQ(reader.queryByRow(table_name, columns, -100, -1, result_set), E_OK);
-    int row_count = 0;
-    bool has_next = false;
-    while (result_set->next(has_next) == E_OK && has_next) {
-        row_count++;
-    }
-    ASSERT_EQ(row_count, total_rows);
-    reader.destroy_query_data_set(result_set);
+    // 接口契约要求 offset >= 0，负偏移返回 E_INVALID_ARG
+    ASSERT_EQ(reader.queryByRow(table_name, columns, -100, -1, result_set), E_INVALID_ARG);
+    ASSERT_EQ(result_set, nullptr);
     ASSERT_EQ(reader.close(), E_OK);
 }
 
