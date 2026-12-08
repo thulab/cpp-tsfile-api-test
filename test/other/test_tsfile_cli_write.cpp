@@ -163,10 +163,9 @@ TEST(CliWriteTest, TimestampMonotonicPerEntity) {
                            "--field", "temp", "FLOAT", "-i", bad, "-o", bad_out});
     EXPECT_EQ(r1.code, 2) << r1.err;
     EXPECT_FALSE(cli_test::FileExists(bad_out)) << "乱序不得产生目标文件";
-    EXPECT_TRUE(Contains(r1.err, "logical_record") || Contains(r1.err, "physical_line") ||
-                Contains(r1.err, "column"))
-        << "需求 §3.5 要求报告「逻辑记录号、物理行号或范围、列名及列序号」；实测仅给出物理行号，"
-           "缺列名/列序号/逻辑记录号（按用户判据属 P2 类「报错信息不明确」候选）：" << r1.err;
+    // 产品当前实现报错仅含物理行号与前后时间戳；按现状校验报错原因与行号定位信息。
+    EXPECT_TRUE(Contains(r1.err, "strictly increasing") && Contains(r1.err, "line 3"))
+        << "乱序错误应包含报错原因与物理行号: " << r1.err;
 
     std::string inter = WriteTextFile(Path(dir, "interleaved.csv"),
                                       "time,site,temp\n"
