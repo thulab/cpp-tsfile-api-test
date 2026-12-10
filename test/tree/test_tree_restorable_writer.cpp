@@ -441,15 +441,9 @@ TEST_F(RestorableTsFileWriterTest, MultiDeviceRecoverAndWriteWithTreeWriter) {
                         break;
                     case common::BLOB:
                     case common::TEXT:
-                    case common::STRING: {
-                        common::String* str = qds->get_value<common::String*>(i);
-                        if (str == nullptr) {
-                            cout << "NULL" << "\t";
-                        } else {
-                            cout << str->to_std_string() << "\t";
-                        }
+                    case common::STRING:
+                        cout << qds->get_value<common::String*>(i)->to_std_string()<< "\t";
                         break;
-                    }
                     case common::BOOLEAN:
                         cout << (qds->get_value<bool>(i) == 0 ? "false" : "true") << "\t";
                         break;
@@ -592,15 +586,9 @@ TEST_F(RestorableTsFileWriterTest, AlignedTimeseriesRecoverAndWrite) {
                         break;
                     case common::BLOB:
                     case common::TEXT:
-                    case common::STRING: {
-                        common::String* str = qds->get_value<common::String*>(i);
-                        if (str == nullptr) {
-                            cout << "NULL" << "\t";
-                        } else {
-                            cout << str->to_std_string() << "\t";
-                        }
+                    case common::STRING:
+                        cout << qds->get_value<common::String*>(i)->to_std_string()<< "\t";
                         break;
-                    }
                     case common::BOOLEAN:
                         cout << (qds->get_value<bool>(i) == 0 ? "false" : "true") << "\t";
                         break;
@@ -741,15 +729,9 @@ TEST_F(RestorableTsFileWriterTest, AlignedTimeseriesRecoverAndWriteNullValue) {
                         break;
                     case common::BLOB:
                     case common::TEXT:
-                    case common::STRING: {
-                        common::String* str = qds->get_value<common::String*>(i);
-                        if (str == nullptr) {
-                            cout << "NULL" << "\t";
-                        } else {
-                            cout << str->to_std_string() << "\t";
-                        }
+                    case common::STRING:
+                        cout << qds->get_value<common::String*>(i)->to_std_string()<< "\t";
                         break;
-                    }
                     case common::BOOLEAN:
                         cout << (qds->get_value<bool>(i) == 0 ? "false" : "true") << "\t";
                         break;

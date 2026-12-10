@@ -27,6 +27,16 @@ ${CMAKE_SOURCE_DIR}/test/other/test_rle_malformed_input.cpp
 ${CMAKE_SOURCE_DIR}/test/other/test_alp_encoding.cpp
 ${CMAKE_SOURCE_DIR}/test/other/test_alp_security.cpp
 ${CMAKE_SOURCE_DIR}/test/other/test_alp_errors.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn171_non_decreasing.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn177_capi.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn177_capi_ext.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn177_ext.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn191_not_between.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn192_capacity.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn197_malformed.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn204_multipath_null.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn211_sprintz_int.cpp
+${CMAKE_SOURCE_DIR}/test/other/test_rn213_long_column.cpp
 # 测试覆盖率的源文件
 ${CMAKE_SOURCE_DIR}/include
 )
