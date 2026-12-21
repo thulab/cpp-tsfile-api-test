@@ -290,12 +290,16 @@ TEST(RleMalformedInputTest, FloatDoubleMalformedRejected) {
         const int rf = decode_float_scalar(c.pattern);
         const int rd = decode_double_scalar(c.pattern);
         // float/double reuse the int decoders; assert the observed per-case
-        // error code instead of a generic non-OK check.
+        // error code instead of a generic non-OK check. Since product #1235
+        // (4df81b8bd), malformed varint / zero-length headers (width_wrap,
+        // width_zero) are rejected as E_TSFILE_CORRUPTED like the int path.
         int expected = common::E_PARTIAL_READ;
         if (std::strcmp(c.name, "last9") == 0 ||
             std::strcmp(c.name, "last255") == 0 ||
             std::strcmp(c.name, "group_over") == 0 ||
-            std::strcmp(c.name, "value_overflow") == 0) {
+            std::strcmp(c.name, "value_overflow") == 0 ||
+            std::strcmp(c.name, "width_wrap") == 0 ||
+            std::strcmp(c.name, "width_zero") == 0) {
             expected = common::E_TSFILE_CORRUPTED;
         } else if (std::strcmp(c.name, "last0") == 0) {
             expected = common::E_DECODE_ERR;
