@@ -106,7 +106,8 @@ class AlpErrorTest : public ::testing::Test {
 
 // Case 19: ALP registered on a non-float type.  Registration is accepted (the
 // baseline contract question is still open); writing must fail visibly instead
-// of corrupting data or crashing, and the encoder factory must return nullptr.
+// of corrupting data or crashing, and the encoder factory must reject the
+// incompatible type (E_INVALID_ARG with a null encoder).
 TEST_F(AlpErrorTest, NonFloatTypeWithAlpReportsError) {
     const common::TSDataType types[] = {common::INT32, common::INT64,
                                         common::BOOLEAN, common::STRING};
@@ -137,18 +138,23 @@ TEST_F(AlpErrorTest, NonFloatTypeWithAlpReportsError) {
     }
 
     for (common::TSDataType type : types) {
-        Encoder* encoder =
-            EncoderFactory::alloc_value_encoder(common::ALP, type);
+        Encoder* encoder = nullptr;
+        const int alloc_rc =
+            EncoderFactory::alloc_value_encoder(common::ALP, type, encoder);
+        EXPECT_EQ(common::E_INVALID_ARG, alloc_rc)
+            << TypeName(type) << " ALP alloc returned " << alloc_rc;
         EXPECT_EQ(nullptr, encoder)
             << TypeName(type) << " unexpectedly has an ALP encoder";
         EncoderFactory::free(encoder);
     }
-    Encoder* float_encoder =
-        EncoderFactory::alloc_value_encoder(common::ALP, common::FLOAT);
+    Encoder* float_encoder = nullptr;
+    EXPECT_EQ(common::E_OK, EncoderFactory::alloc_value_encoder(
+                                common::ALP, common::FLOAT, float_encoder));
     EXPECT_NE(nullptr, float_encoder);
     EncoderFactory::free(float_encoder);
-    Encoder* double_encoder = EncoderFactory::alloc_value_encoder(
-        common::ALP, common::DOUBLE);
+    Encoder* double_encoder = nullptr;
+    EXPECT_EQ(common::E_OK, EncoderFactory::alloc_value_encoder(
+                                common::ALP, common::DOUBLE, double_encoder));
     EXPECT_NE(nullptr, double_encoder);
     EncoderFactory::free(double_encoder);
 }
