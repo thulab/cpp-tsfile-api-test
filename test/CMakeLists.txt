@@ -10,6 +10,7 @@ ${CMAKE_SOURCE_DIR}/test/tree/test_tree_writer.cpp
 ${CMAKE_SOURCE_DIR}/test/tree/test_tree_query_by_row.cpp
 ${CMAKE_SOURCE_DIR}/test/tree/test_tree_get_timeseries_metadata.cpp
 ${CMAKE_SOURCE_DIR}/test/tree/test_tree_restorable_writer.cpp
+${CMAKE_SOURCE_DIR}/test/tree/test_rn170_java_nonascii.cpp
 # 文件后端 / mmap 读后端用例（RN-144）
 ${CMAKE_SOURCE_DIR}/test/other/test_file_read_backend.cpp
 ${CMAKE_SOURCE_DIR}/test/other/test_random_access_contract.cpp

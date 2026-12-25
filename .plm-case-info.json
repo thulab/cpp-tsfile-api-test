@@ -743,18 +743,6 @@
   "automationType": "cpp",
   "plmDescription": "UTF-8 路径下的本地随机读文件可正常打开读取（编号回填：由 2026-10-12 导入的 RN-142~147 批次）"
  },
- "TsFile-662": {
-  "name": "跨语言｜C++ 打开 Python 生成的索引",
-  "nodeId": "DatasetIndexCrossLangTest.OpensPythonIndexAndResolvesIds",
-  "automationType": "cpp",
-  "plmDescription": "补齐自测 case05（跨语言外部索引未执行）：用 Python 生成的 `.tsidx` 在 C++ 侧打开并按四类查找验证（编号回填：由 2026-10-12 导入的 RN-142~147 批次）"
- },
- "TsFile-663": {
-  "name": "跨语言｜损坏索引的状态码钉死",
-  "nodeId": "DatasetIndexCrossLangTest.RejectsDamagedIndexWithSpecificStatus",
-  "automationType": "cpp",
-  "plmDescription": "C++ 侧对各类损坏索引必须返回具体状态码（不使用笼统判据）（编号回填：由 2026-10-12 导入的 RN-142~147 批次）"
- },
  "TsFile-791": {
   "name": "C++ 接入｜RandomAccessReadFile 基线",
   "nodeId": "RandomAccessReadContract.Case42BaselineMatchesPathReader",
@@ -784,5 +772,941 @@
   "nodeId": "RandomAccessReadContract.Case60NonEofShortReadRecorded",
   "automationType": "cpp",
   "plmDescription": "设计文档 §4.1.2 要求实现内部连续处理短读；验证「实现故意在非 EOF 返回短读」时的实际行为口径（编号回填：由 2026-10-12 导入的 RN-142~147 批次）"
+ },
+ "TsFile-1385": {
+  "name": "ALP 编码｜对齐树大规模往返",
+  "nodeId": "AlpEncodingTest.AlignedLargeScaleRoundTrip",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜对齐树大规模往返"
+ },
+ "TsFile-1386": {
+  "name": "ALP 编码｜块边界行数 1023/1024/1025/2048/2049",
+  "nodeId": "AlpEncodingTest.BlockBoundaryRows",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜块边界行数 1023/1024/1025/2048/2049"
+ },
+ "TsFile-1387": {
+  "name": "ALP 编码｜树模型五种压缩算法矩阵",
+  "nodeId": "AlpEncodingTest.CompressionMatrix",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜树模型五种压缩算法矩阵"
+ },
+ "TsFile-1388": {
+  "name": "ALP 编码｜编码元数据正确记录",
+  "nodeId": "AlpEncodingTest.EncodingRecorded",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜编码元数据正确记录"
+ },
+ "TsFile-1389": {
+  "name": "ALP 编码｜高熵数据回退 PLAIN",
+  "nodeId": "AlpEncodingTest.HighEntropyFallsBackToPlain",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜高熵数据回退 PLAIN"
+ },
+ "TsFile-1390": {
+  "name": "ALP 编码｜对齐与非对齐混合写入读回",
+  "nodeId": "AlpEncodingTest.MixedAlignedAndNonAligned",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜对齐与非对齐混合写入读回"
+ },
+ "TsFile-1391": {
+  "name": "ALP 编码｜多页与多 ChunkGroup 读写",
+  "nodeId": "AlpEncodingTest.MultiPageAndChunkGroups",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜多页与多 ChunkGroup 读写"
+ },
+ "TsFile-1392": {
+  "name": "ALP 编码｜非对齐树大规模往返",
+  "nodeId": "AlpEncodingTest.NonAlignedLargeScaleRoundTrip",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜非对齐树大规模往返"
+ },
+ "TsFile-1393": {
+  "name": "ALP 编码｜非 ASCII 设备与测点往返",
+  "nodeId": "AlpEncodingTest.NonAsciiDeviceAndMeasurement",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜非 ASCII 设备与测点往返"
+ },
+ "TsFile-1394": {
+  "name": "ALP 编码｜非 ASCII 表名与列名往返",
+  "nodeId": "AlpEncodingTest.NonAsciiTableAndColumns",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜非 ASCII 表名与列名往返"
+ },
+ "TsFile-1395": {
+  "name": "ALP 编码｜重复读取 Python 写出的夹具",
+  "nodeId": "AlpEncodingTest.ReadsPythonFixtureTwice",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜重复读取 Python 写出的夹具"
+ },
+ "TsFile-1396": {
+  "name": "ALP 编码｜读取 Python 写出的 ALP 文件",
+  "nodeId": "AlpEncodingTest.ReadsPythonWrittenAlp",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜读取 Python 写出的 ALP 文件"
+ },
+ "TsFile-1397": {
+  "name": "ALP 编码｜特殊浮点值逐位一致",
+  "nodeId": "AlpEncodingTest.SpecialValuesBitExact",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜特殊浮点值逐位一致"
+ },
+ "TsFile-1398": {
+  "name": "ALP 编码｜表模型五种压缩算法矩阵",
+  "nodeId": "AlpEncodingTest.TableCompressionMatrix",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜表模型五种压缩算法矩阵"
+ },
+ "TsFile-1399": {
+  "name": "ALP 编码｜表模型多设备多 Chunk",
+  "nodeId": "AlpEncodingTest.TableMultiDeviceMultiChunk",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜表模型多设备多 Chunk"
+ },
+ "TsFile-1400": {
+  "name": "ALP 编码｜表模型按行查询一致性",
+  "nodeId": "AlpEncodingTest.TableQueryByRowConsistency",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜表模型按行查询一致性"
+ },
+ "TsFile-1401": {
+  "name": "ALP 编码｜宽表大规模往返",
+  "nodeId": "AlpEncodingTest.TableWideLargeScale",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜宽表大规模往返"
+ },
+ "TsFile-1402": {
+  "name": "ALP 错误｜非法全局浮点编码被拒绝且不污染配置",
+  "nodeId": "AlpErrorTest.InvalidGlobalEncodingRejected",
+  "automationType": "cpp",
+  "plmDescription": "ALP 错误｜非法全局浮点编码被拒绝且不污染配置"
+ },
+ "TsFile-1403": {
+  "name": "ALP 错误｜非浮点类型使用 ALP 写入报错",
+  "nodeId": "AlpErrorTest.NonFloatTypeWithAlpReportsError",
+  "automationType": "cpp",
+  "plmDescription": "ALP 错误｜非浮点类型使用 ALP 写入报错"
+ },
+ "TsFile-1404": {
+  "name": "ALP 错误｜非浮点类型注册 ALP 行为登记",
+  "nodeId": "AlpErrorTest.RegisterNonFloatAlp",
+  "automationType": "cpp",
+  "plmDescription": "ALP 错误｜非浮点类型注册 ALP 行为登记"
+ },
+ "TsFile-1405": {
+  "name": "ALP 编码｜生成 Java 兼容性夹具",
+  "nodeId": "AlpJavaFixtureTest.GenerateJavaCompatFixture",
+  "automationType": "cpp",
+  "plmDescription": "ALP 编码｜生成 Java 兼容性夹具"
+ },
+ "TsFile-1406": {
+  "name": "ALP 安全｜磁盘 ALP 页篡改经 Reader 读取失败",
+  "nodeId": "AlpSecurityTest.CorruptFileReadRejected",
+  "automationType": "cpp",
+  "plmDescription": "ALP 安全｜磁盘 ALP 页篡改经 Reader 读取失败"
+ },
+ "TsFile-1407": {
+  "name": "ALP 安全｜页/块头篡改被拒绝",
+  "nodeId": "AlpSecurityTest.CorruptHeadersRejected",
+  "automationType": "cpp",
+  "plmDescription": "ALP 安全｜页/块头篡改被拒绝"
+ },
+ "TsFile-1408": {
+  "name": "ALP 安全｜畸形样本集无 ASan/LSan 报错",
+  "nodeId": "AlpSecurityTest.MalformedCleanUnderAsan",
+  "automationType": "cpp",
+  "plmDescription": "ALP 安全｜畸形样本集无 ASan/LSan 报错"
+ },
+ "TsFile-1409": {
+  "name": "ALP 安全｜任意结构位置截断被拒绝",
+  "nodeId": "AlpSecurityTest.TruncatedPagesRejected",
+  "automationType": "cpp",
+  "plmDescription": "ALP 安全｜任意结构位置截断被拒绝"
+ },
+ "TsFile-1410": {
+  "name": "CLI 计数｜count 字段与实体语义",
+  "nodeId": "CliCountTest.CountFieldsAndEntitySemantics",
+  "automationType": "cpp",
+  "plmDescription": "count 计数语义与 entity_count（需求 3.2.5）"
+ },
+ "TsFile-1411": {
+  "name": "CLI 计数｜空表与选项拒绝",
+  "nodeId": "CliCountTest.EmptyTableAndOptionRejection",
+  "automationType": "cpp",
+  "plmDescription": "count 空表、time_source 与选项拒绝（需求 3.2.5）"
+ },
+ "TsFile-1412": {
+  "name": "CLI 导出｜force 覆盖与同文件保护",
+  "nodeId": "CliExportTest.ForceReplaceAndSameFileGuard",
+  "automationType": "cpp",
+  "plmDescription": "--force 语义与同源/符号链接保护（需求 3.4 + 非功能可靠性）"
+ },
+ "TsFile-1413": {
+  "name": "CLI 导出｜多对象目录与 force 组合拒绝",
+  "nodeId": "CliExportTest.MultiObjectDirAndForceRejection",
+  "automationType": "cpp",
+  "plmDescription": "多对象目录冲突与选项约束（需求 3.4）"
+ },
+ "TsFile-1414": {
+  "name": "CLI 导出｜多对象遇首个错误停止",
+  "nodeId": "CliExportTest.MultiObjectFirstErrorStops",
+  "automationType": "cpp",
+  "plmDescription": "多对象首错即停与部分成功保留（需求 3.4 + 非功能可靠性） 2026-09-29 实测：读取损坏的第二张表时 CLI 段错误（exit 139 = SIGSEGV）， 而需求 §3.1.1 明确「TsFile 损坏」应返回输入问题 2 → 保持失败可见，待用户裁决。"
+ },
+ "TsFile-1415": {
+  "name": "CLI 导出｜多对象 manifest 完整性",
+  "nodeId": "CliExportTest.MultiObjectManifestComplete",
+  "automationType": "cpp",
+  "plmDescription": "多对象 manifest 与编号文件（需求 3.4）"
+ },
+ "TsFile-1416": {
+  "name": "CLI 导出｜多对象预检无副作用",
+  "nodeId": "CliExportTest.MultiObjectPreflightNoSideEffects",
+  "automationType": "cpp",
+  "plmDescription": "多对象预校验失败不创建目录（需求 3.4）"
+ },
+ "TsFile-1417": {
+  "name": "CLI 导出｜必填与不支持选项校验",
+  "nodeId": "CliExportTest.RequiredAndUnsupportedOptions",
+  "automationType": "cpp",
+  "plmDescription": "export 必填项与不支持选项（需求 3.4 异常表）"
+ },
+ "TsFile-1418": {
+  "name": "CLI 导出｜单对象导出与 cat 逐字节一致",
+  "nodeId": "CliExportTest.SingleObjectMatchesCatBytewise",
+  "automationType": "cpp",
+  "plmDescription": "单对象导出与 cat 逐字节一致（需求 3.4）"
+ },
+ "TsFile-1419": {
+  "name": "CLI 导出｜零行提交与 offset 溢出",
+  "nodeId": "CliExportTest.ZeroRowCommitAndOffsetOverflow",
+  "automationType": "cpp",
+  "plmDescription": "导出零行与 offset 越界（需求 3.4 异常表）"
+ },
+ "TsFile-1420": {
+  "name": "CLI 格式输出｜CSV 前导反斜杠规则",
+  "nodeId": "CliFormatTest.CsvLeadingBackslashRule",
+  "automationType": "cpp",
+  "plmDescription": "用例 11b：CSV 行首反斜杠加倍规则（需求 3.1.3 与设计决策 D-047） 2026-09-29 实测：实现未加倍（原样输出 \\leading）→ 待用户裁决"
+ },
+ "TsFile-1421": {
+  "name": "CLI 格式输出｜CSV NULL 字面量往返",
+  "nodeId": "CliFormatTest.CsvNullLiteralRoundTrip",
+  "automationType": "cpp",
+  "plmDescription": "用例 11c：NULL 与字面文本 \\N 的 CSV 往返可逆性（需求 3.1.3 + D-047） 2026-09-29 实测：CSV 输出把 NULL 与字面 \\N 打成同形，再导入后字面 \\N 被吞成 NULL（静默数据损坏） → 已出独立缺陷报告，保持失败可见。"
+ },
+ "TsFile-1422": {
+  "name": "CLI 格式输出｜CSV RFC4180、NULL 与类型契约",
+  "nodeId": "CliFormatTest.CsvRfc4180NullAndTypeContract",
+  "automationType": "cpp",
+  "plmDescription": "CSV 表头/RFC4180/空值与类型词法契约（需求 3.1.3）"
+ },
+ "TsFile-1423": {
+  "name": "CLI 格式输出｜默认格式与禁止类型推断",
+  "nodeId": "CliFormatTest.DefaultFormatAndNoInference",
+  "automationType": "cpp",
+  "plmDescription": "默认格式与不自动推断（需求 3.1.3）"
+ },
+ "TsFile-1424": {
+  "name": "CLI 格式输出｜ndjson 对象与类型契约",
+  "nodeId": "CliFormatTest.NdjsonObjectAndTypeContract",
+  "automationType": "cpp",
+  "plmDescription": "NDJSON 逐行对象与类型/null 契约（需求 3.1.3）"
+ },
+ "TsFile-1425": {
+  "name": "CLI 格式输出｜table 表头、零行与超长值",
+  "nodeId": "CliFormatTest.TableHeaderZeroRowAndLongValue",
+  "automationType": "cpp",
+  "plmDescription": "table 表头/零行/长值不截断（需求 3.1.3）"
+ },
+ "TsFile-1426": {
+  "name": "CLI 格式输出｜table 可见字符转义契约",
+  "nodeId": "CliFormatTest.TableVisibleEscapingContract",
+  "automationType": "cpp",
+  "plmDescription": "用例 9b：table 格式控制字符可见转义（需求 3.1.3 与设计决策 D-056） EXPECT：反斜杠/换行/回车/制表符分别显示为 \\\\、\\n、\\r、\\t，一个逻辑记录一个物理行 2026-09-29 实测（缺陷态）：实现按原字符输出（未转义），换行会把一条记录拆成两行 → 已提报 TsFile-154 2026-10-09 复测（#974 修复后）：三项转义断言全部通过；行数修正 9→8——夹具为 7 条数据 + 1 行表头， 原期望 9 把缺陷态「换行拆断」多出的 1 行误当基准，属测试代码笔误，与需"
+ },
+ "TsFile-1427": {
+  "name": "CLI 格式输出｜table/ndjson/csv 三种格式等价",
+  "nodeId": "CliFormatTest.ThreeFormatsAreEquivalent",
+  "automationType": "cpp",
+  "plmDescription": "三种格式同范围数据等价（需求 3.1.3）"
+ },
+ "TsFile-1428": {
+  "name": "CLI 互通｜CLI 输出由 C++ SDK 读回",
+  "nodeId": "CliInteropTest.CliOutputReadByCppSdk",
+  "automationType": "cpp",
+  "plmDescription": "CLI 写出的文件由 C++ SDK 读回（同源互通）"
+ },
+ "TsFile-1429": {
+  "name": "CLI 元数据｜ls 按原生顺序列出对象",
+  "nodeId": "CliMetaTest.LsListsObjectsInNativeOrder",
+  "automationType": "cpp",
+  "plmDescription": "ls 对象列表与原生顺序（需求 3.2.1）"
+ },
+ "TsFile-1430": {
+  "name": "CLI 元数据｜ls 作用域与坏输入校验",
+  "nodeId": "CliMetaTest.LsRejectsScopeAndBadInput",
+  "automationType": "cpp",
+  "plmDescription": "ls 选项与输入异常（需求 3.2.1 异常表）"
+ },
+ "TsFile-1431": {
+  "name": "CLI 元数据｜meta 字段与文件真实内容一致",
+  "nodeId": "CliMetaTest.MetaFieldsMatchFileTruth",
+  "automationType": "cpp",
+  "plmDescription": "meta 三字段与真实文件属性一致（需求 3.2.3）"
+ },
+ "TsFile-1432": {
+  "name": "CLI 元数据｜meta 作用域校验与坏输入失败",
+  "nodeId": "CliMetaTest.MetaRejectsScopeAndFailsOnBadInput",
+  "automationType": "cpp",
+  "plmDescription": "meta 选项拒绝与输入异常（需求 3.2.3 异常表）"
+ },
+ "TsFile-1433": {
+  "name": "CLI 行读取｜cat 读取全部匹配行",
+  "nodeId": "CliRowReadTest.CatReadsAllMatchingRows",
+  "automationType": "cpp",
+  "plmDescription": "cat 读取全部匹配行（需求 3.3.2）"
+ },
+ "TsFile-1434": {
+  "name": "CLI 行读取｜空文件零行契约",
+  "nodeId": "CliRowReadTest.EmptyFileZeroRowContracts",
+  "automationType": "cpp",
+  "plmDescription": "空文件与零行三格式契约（需求 3.1.4.3 + 3.1.3）"
+ },
+ "TsFile-1435": {
+  "name": "CLI 行读取｜head 默认 10 行与全量前缀一致",
+  "nodeId": "CliRowReadTest.HeadDefaultLimitAndPrefix",
+  "automationType": "cpp",
+  "plmDescription": "head 默认 10 行与 -n 生效（需求 3.3.1；D-023 行序）"
+ },
+ "TsFile-1436": {
+  "name": "CLI 行读取｜测点列投影规则",
+  "nodeId": "CliRowReadTest.MeasurementProjectionRules",
+  "automationType": "cpp",
+  "plmDescription": "-m 投影语义与非法形式（需求 3.1.4.2）"
+ },
+ "TsFile-1437": {
+  "name": "CLI 行读取｜offset/limit 边界",
+  "nodeId": "CliRowReadTest.OffsetLimitBoundaries",
+  "automationType": "cpp",
+  "plmDescription": "offset/limit 临界语义（需求 3.1.4.3）"
+ },
+ "TsFile-1438": {
+  "name": "CLI 行读取｜结果列规则与 TAG 前置",
+  "nodeId": "CliRowReadTest.ResultColumnRules",
+  "automationType": "cpp",
+  "plmDescription": "结果列规则与 TAG 恒在前（需求 3.1.4.2）"
+ },
+ "TsFile-1439": {
+  "name": "CLI 行读取｜仅单对象时作用域可选",
+  "nodeId": "CliRowReadTest.ScopeOptionalOnlyForSingleObject",
+  "automationType": "cpp",
+  "plmDescription": "单对象可省作用域、多对象必显（需求 3.1.4.1）"
+ },
+ "TsFile-1440": {
+  "name": "CLI 行读取｜SIGPIPE 返回执行错误",
+  "nodeId": "CliRowReadTest.SigpipeReturnsExecutionError",
+  "automationType": "cpp",
+  "plmDescription": "下游提前关闭管道 → 退出码 3（需求 3.1.3 输出通道与完整性）"
+ },
+ "TsFile-1441": {
+  "name": "CLI 行读取｜TAG 必填与组合过滤",
+  "nodeId": "CliRowReadTest.TagMatchRequiredAndCombine",
+  "automationType": "cpp",
+  "plmDescription": "多条件 tag-match 必填与 all/any（需求 3.1.4.4）"
+ },
+ "TsFile-1442": {
+  "name": "CLI 行读取｜TAG NULL、空串与字面量 NULL",
+  "nodeId": "CliRowReadTest.TagNullEmptyAndLiteralNull",
+  "automationType": "cpp",
+  "plmDescription": "TAG 的 null / 空串 / 字符串 \"null\" 可区分（需求 3.1.4.5）"
+ },
+ "TsFile-1443": {
+  "name": "CLI 行读取｜TAG 谓词语义",
+  "nodeId": "CliRowReadTest.TagPredicateSemantics",
+  "automationType": "cpp",
+  "plmDescription": "TAG 五种谓词语义（需求 3.1.4.4）"
+ },
+ "TsFile-1444": {
+  "name": "CLI 行读取｜TAG 正则校验",
+  "nodeId": "CliRowReadTest.TagRegexpValidation",
+  "automationType": "cpp",
+  "plmDescription": "regexp 完整匹配与非法正则（需求 3.1.4.4）"
+ },
+ "TsFile-1445": {
+  "name": "CLI 行读取｜时间范围闭区间与数值语义",
+  "nodeId": "CliRowReadTest.TimeRangeInclusiveAndLexical",
+  "automationType": "cpp",
+  "plmDescription": "时间范围闭区间与词法校验（需求 3.1.4.3）"
+ },
+ "TsFile-1446": {
+  "name": "CLI 安全｜cat 流式输出内存有界",
+  "nodeId": "CliSafetyTest.CatStreamsWithBoundedMemory",
+  "automationType": "cpp",
+  "plmDescription": "大文件流式读取的内存有界性（需求非功能「性能与资源边界」）"
+ },
+ "TsFile-1447": {
+  "name": "CLI 安全｜数据内容永不执行",
+  "nodeId": "CliSafetyTest.DataIsNeverExecuted",
+  "automationType": "cpp",
+  "plmDescription": "字段值中的提示注入文本原样处理、不被执行（需求非功能「本地执行与安全」）"
+ },
+ "TsFile-1448": {
+  "name": "CLI 安全｜非法 UTF-8 标识符处理",
+  "nodeId": "CliSafetyTest.InvalidUtf8IdentifierHandling",
+  "automationType": "cpp",
+  "plmDescription": "非法 UTF-8 标识符替换（需求 3.1.2） 说明：需先能用 SDK 写出含非法 UTF-8 名称的文件；写不出时按夹具失败暴露（不静默跳过）。"
+ },
+ "TsFile-1449": {
+  "name": "CLI 安全｜源文件只读且无临时残留",
+  "nodeId": "CliSafetyTest.SourceReadOnlyAndNoTempResidue",
+  "automationType": "cpp",
+  "plmDescription": "源文件只读性与失败后无暂存物残留（需求非功能「可靠性 / 异常中止与暂存物」）"
+ },
+ "TsFile-1450": {
+  "name": "CLI 安全｜特殊文件与文件身份校验",
+  "nodeId": "CliSafetyTest.SpecialFilesAndIdentityChecks",
+  "automationType": "cpp",
+  "plmDescription": "特殊文件与符号链接/硬链接身份检查（需求非功能「可靠性与数据完整性」）"
+ },
+ "TsFile-1451": {
+  "name": "CLI Schema｜列选择与类别规则",
+  "nodeId": "CliSchemaTest.ColumnSelectionAndCategoryRules",
+  "automationType": "cpp",
+  "plmDescription": "schema 列选择与顺序/Category 约束（需求 3.2.2 异常表）"
+ },
+ "TsFile-1452": {
+  "name": "CLI Schema｜名称匹配与规范名",
+  "nodeId": "CliSchemaTest.NameMatchingAndCanonicalNames",
+  "automationType": "cpp",
+  "plmDescription": "表模型名称 ASCII 大小写不敏感并使用规范名（需求 3.1.4.2）"
+ },
+ "TsFile-1453": {
+  "name": "CLI Schema｜七字段契约与写入器一致",
+  "nodeId": "CliSchemaTest.SevenFieldContractMatchesWriter",
+  "automationType": "cpp",
+  "plmDescription": "schema 七字段与物理事实（需求 3.2.2）"
+ },
+ "TsFile-1454": {
+  "name": "CLI 结构透视｜输出选项原子性",
+  "nodeId": "CliSketchTest.OutputOptionAtomicity",
+  "automationType": "cpp",
+  "plmDescription": "sketch 选项约束与输出原子性（需求 3.2.6 异常表）"
+ },
+ "TsFile-1455": {
+  "name": "CLI 结构透视｜输出完整物理布局",
+  "nodeId": "CliSketchTest.PrintsCompletePhysicalLayout",
+  "automationType": "cpp",
+  "plmDescription": "sketch 完整物理结构输出与 -o 一致性（需求 3.2.6） 树模型给出完整物理布局（marker/Chunk/页/尾部）；表模型的输出形态见 26b"
+ },
+ "TsFile-1456": {
+  "name": "CLI 结构透视｜表模型 sketch 输出形态",
+  "nodeId": "CliSketchTest.TableModelSketchOutputShape",
+  "automationType": "cpp",
+  "plmDescription": "用例 26b：表模型 sketch 的输出形态（需求 3.2.6 / D-191） 2026-09-29 实测（缺陷态）：表模型仅输出 `file path` 与 `model: table` 两行，不展开 Chunk/Page/尾部 → 已提报 TsFile-156 2026-10-09 复测（#838+#978 修复后）：sketch 输出真实物理布局，表模型与 tree 一致（magic head/ChunkGroup/Page/ metadata/magic tail/END of TsFile）；旧桩独有"
+ },
+ "TsFile-1457": {
+  "name": "CLI 统计｜NULL 计数始终为数值",
+  "nodeId": "CliStatsTest.NullCountIsAlwaysNumeric",
+  "automationType": "cpp",
+  "plmDescription": "用例 23b：stats 的 null_count 必须给出数值（需求示例全部为数字，且 §3.2.4「统计缺失或不可靠时扫描补算，不能用默认值代替」） 2026-09-29 实测：statistics 路径下 null_count 恒为 \\N → 待用户裁决"
+ },
+ "TsFile-1458": {
+  "name": "CLI 统计｜stats 字段与实体拆分",
+  "nodeId": "CliStatsTest.StatsFieldsAndEntitySplit",
+  "automationType": "cpp",
+  "plmDescription": "stats 字段真值与按实体拆分（需求 3.2.4）"
+ },
+ "TsFile-1459": {
+  "name": "CLI 统计｜stats 数据来源与数值正确性",
+  "nodeId": "CliStatsTest.StatsSourceAndValueCorrectness",
+  "automationType": "cpp",
+  "plmDescription": "stats_source 来源标注与补算（需求 3.2.4 + 非功能性能边界）"
+ },
+ "TsFile-1460": {
+  "name": "CLI 统计｜数据类型支持矩阵",
+  "nodeId": "CliStatsTest.TypeSupportMatrix",
+  "automationType": "cpp",
+  "plmDescription": "stats 类型适用范围矩阵（需求 3.2.4 类型表）"
+ },
+ "TsFile-1461": {
+  "name": "CLI 命令面｜退出码矩阵符合约定",
+  "nodeId": "CliSurfaceTest.ExitCodeMatrix",
+  "automationType": "cpp",
+  "plmDescription": "状态码 0/1/2/3 分层矩阵（需求 3.1.1）"
+ },
+ "TsFile-1462": {
+  "name": "CLI 命令面｜文件路径必须位于最后一个位置参数",
+  "nodeId": "CliSurfaceTest.FilePathMustBeLastPositional",
+  "automationType": "cpp",
+  "plmDescription": "文件路径必须是最后一个位置参数（需求 3.1.2）"
+ },
+ "TsFile-1463": {
+  "name": "CLI 命令面｜help 独立输出与作用域提示",
+  "nodeId": "CliSurfaceTest.HelpIsStandaloneAndScoped",
+  "automationType": "cpp",
+  "plmDescription": "顶层与命令级 help 独占输出（需求 3.1.1）"
+ },
+ "TsFile-1464": {
+  "name": "CLI 命令面｜模型自动识别与作用域规则",
+  "nodeId": "CliSurfaceTest.ModelDetectionAndScopeRules",
+  "automationType": "cpp",
+  "plmDescription": "模型自动识别与作用域匹配/互斥（需求 3.1.4.1）"
+ },
+ "TsFile-1465": {
+  "name": "CLI 命令面｜无参数与未知命令返回用法错误",
+  "nodeId": "CliSurfaceTest.NoArgsAndUnknownCommandUsageError",
+  "automationType": "cpp",
+  "plmDescription": "无参数与未知命令的用法报错（需求 3.1.1）"
+ },
+ "TsFile-1466": {
+  "name": "CLI 命令面｜非纯模型命令组合被拒绝",
+  "nodeId": "CliSurfaceTest.NonPureModelRejected",
+  "automationType": "cpp",
+  "plmDescription": "非纯模型文件按输入问题拒绝（需求 3.1.4.1 + 验收范围「文件查看」）"
+ },
+ "TsFile-1467": {
+  "name": "CLI 命令面｜单值选项重复出现报错",
+  "nodeId": "CliSurfaceTest.SingletonOptionRepeatsAreErrors",
+  "automationType": "cpp",
+  "plmDescription": "单值选项重复与非法取值为用法错误（需求 3.1.2）"
+ },
+ "TsFile-1468": {
+  "name": "CLI 命令面｜version 行格式契约",
+  "nodeId": "CliSurfaceTest.VersionLineContract",
+  "automationType": "cpp",
+  "plmDescription": "--version 独占输出四元信息（需求 3.1.1）"
+ },
+ "TsFile-1469": {
+  "name": "CLI 写入｜表头结构错误在数据前报错",
+  "nodeId": "CliWriteTest.HeaderShapeErrorsBeforeData",
+  "automationType": "cpp",
+  "plmDescription": "header 形状错误在读取数据前失败（需求 3.5）"
+ },
+ "TsFile-1470": {
+  "name": "CLI 写入｜导入往返与读回校验",
+  "nodeId": "CliWriteTest.ImportRoundTripWithReadBack",
+  "automationType": "cpp",
+  "plmDescription": "CSV 导入基本往返（含回读）（需求 3.5）"
+ },
+ "TsFile-1471": {
+  "name": "CLI 写入｜输入源规则",
+  "nodeId": "CliWriteTest.InputSourceRules",
+  "automationType": "cpp",
+  "plmDescription": "输入来源规则（需求 3.5）"
+ },
+ "TsFile-1472": {
+  "name": "CLI 写入｜严格 CSV 语法校验",
+  "nodeId": "CliWriteTest.StrictCsvSyntax",
+  "automationType": "cpp",
+  "plmDescription": "严格 CSV 语法与 BOM（需求 3.5）"
+ },
+ "TsFile-1473": {
+  "name": "CLI 写入｜结构声明规则",
+  "nodeId": "CliWriteTest.StructureDeclarationRules",
+  "automationType": "cpp",
+  "plmDescription": "结构声明约束（需求 3.5）"
+ },
+ "TsFile-1474": {
+  "name": "CLI 写入｜目标文件保护与 verbose 输出",
+  "nodeId": "CliWriteTest.TargetProtectionAndVerbose",
+  "automationType": "cpp",
+  "plmDescription": "目标保护、原子性与 -v 摘要（需求 3.5）"
+ },
+ "TsFile-1475": {
+  "name": "CLI 写入｜实体内时间戳单调校验",
+  "nodeId": "CliWriteTest.TimestampMonotonicPerEntity",
+  "automationType": "cpp",
+  "plmDescription": "时间严格递增与实体交错（需求 3.5）"
+ },
+ "TsFile-1476": {
+  "name": "CLI 写入｜物理类型覆盖规则",
+  "nodeId": "CliWriteTest.TypePhysicalOverrides",
+  "automationType": "cpp",
+  "plmDescription": "类型与物理参数 override（需求 3.5）"
+ },
+ "TsFile-1477": {
+  "name": "CLI 写入｜零 Tag 与 NULL 实体",
+  "nodeId": "CliWriteTest.ZeroTagAndNullEntities",
+  "automationType": "cpp",
+  "plmDescription": "零 TAG 表与 null/空串实体（需求 3.5）"
+ },
+ "TsFile-1478": {
+  "name": "RLE 畸形输入｜FLOAT/DOUBLE 畸形被拒绝",
+  "nodeId": "RleMalformedInputTest.FloatDoubleMalformedRejected",
+  "automationType": "cpp",
+  "plmDescription": "RLE 畸形输入｜FLOAT/DOUBLE 畸形被拒绝"
+ },
+ "TsFile-1479": {
+  "name": "RLE 畸形输入｜INT32 批量畸形被拒绝",
+  "nodeId": "RleMalformedInputTest.Int32MalformedBatchRejected",
+  "automationType": "cpp",
+  "plmDescription": "RLE 畸形输入｜INT32 批量畸形被拒绝"
+ },
+ "TsFile-1480": {
+  "name": "RLE 畸形输入｜INT32 标量畸形被拒绝",
+  "nodeId": "RleMalformedInputTest.Int32MalformedScalarRejected",
+  "automationType": "cpp",
+  "plmDescription": "RLE 畸形输入｜INT32 标量畸形被拒绝"
+ },
+ "TsFile-1481": {
+  "name": "RLE 畸形输入｜INT64 批量畸形被拒绝",
+  "nodeId": "RleMalformedInputTest.Int64MalformedBatchRejected",
+  "automationType": "cpp",
+  "plmDescription": "RLE 畸形输入｜INT64 批量畸形被拒绝"
+ },
+ "TsFile-1482": {
+  "name": "RLE 畸形输入｜INT64 标量畸形被拒绝",
+  "nodeId": "RleMalformedInputTest.Int64MalformedScalarRejected",
+  "automationType": "cpp",
+  "plmDescription": "RLE 畸形输入｜INT64 标量畸形被拒绝"
+ },
+ "TsFile-1483": {
+  "name": "RLE 畸形输入｜修复后合法 RLE 往返仍正常",
+  "nodeId": "RleMalformedInputTest.ValidRleRoundTripStillWorks",
+  "automationType": "cpp",
+  "plmDescription": "RLE 畸形输入｜修复后合法 RLE 往返仍正常"
+ },
+ "TsFile-1484": {
+  "name": "RN170 跨语言｜C++ 读取 Java 写出的非 ASCII 树文件",
+  "nodeId": "Rn170JavaNonAsciiCrossLang.CppReadsJavaWrittenNonAsciiTree",
+  "automationType": "cpp",
+  "plmDescription": "RN-170：C++ 读取 Java（rc/2.5.1，默认编码）写出的非 ASCII 设备路径树文件。 fixture = fixtures/rn170/java_tree_nonascii.tsfile 生成参数：device=root.测试.设备1，测点=温度/湿度，10 行； 时间戳 1000..1009，温度 20..29，湿度 50..59。生成命令见 fixtures/rn170/README.md。"
+ },
+ "TsFile-1485": {
+  "name": "非递减时间戳｜批量写入行为",
+  "nodeId": "Rn171Test.BatchWrite",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜批量写入行为"
+ },
+ "TsFile-1486": {
+  "name": "非递减时间戳｜文件属性 allow_non_decreasing 标记",
+  "nodeId": "Rn171Test.FileProperty",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜文件属性 allow_non_decreasing 标记"
+ },
+ "TsFile-1487": {
+  "name": "非递减时间戳｜递减时间戳写入被拒绝",
+  "nodeId": "Rn171Test.RejectDecreasing",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜递减时间戳写入被拒绝"
+ },
+ "TsFile-1488": {
+  "name": "非递减时间戳｜拒绝递减后无副作用",
+  "nodeId": "Rn171Test.RejectSideEffects",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜拒绝递减后无副作用"
+ },
+ "TsFile-1489": {
+  "name": "非递减时间戳｜重开文件追加写入",
+  "nodeId": "Rn171Test.ReopenAppend",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜重开文件追加写入"
+ },
+ "TsFile-1490": {
+  "name": "非递减时间戳｜关闭开关后重开追加被拒绝",
+  "nodeId": "Rn171Test.ReopenAppendDisabled",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜关闭开关后重开追加被拒绝"
+ },
+ "TsFile-1491": {
+  "name": "非递减时间戳｜单点写入行为",
+  "nodeId": "Rn171Test.SinglePointWrite",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜单点写入行为"
+ },
+ "TsFile-1492": {
+  "name": "非递减时间戳｜表模型大规模写入读回",
+  "nodeId": "Rn171Test.TableLargeScale",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜表模型大规模写入读回"
+ },
+ "TsFile-1493": {
+  "name": "非递减时间戳｜表模型混合时间戳写入",
+  "nodeId": "Rn171Test.TableMixedTimestamps",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜表模型混合时间戳写入"
+ },
+ "TsFile-1494": {
+  "name": "非递减时间戳｜Tablet 内部递减时间戳被拒绝",
+  "nodeId": "Rn171Test.TabletInternalDecreasing",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜Tablet 内部递减时间戳被拒绝"
+ },
+ "TsFile-1495": {
+  "name": "非递减时间戳｜树模型对齐大规模写入",
+  "nodeId": "Rn171Test.TreeAlignedLargeScale",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜树模型对齐大规模写入"
+ },
+ "TsFile-1496": {
+  "name": "非递减时间戳｜树模型非对齐大规模写入",
+  "nodeId": "Rn171Test.TreeNonAlignedLargeScale",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜树模型非对齐大规模写入"
+ },
+ "TsFile-1497": {
+  "name": "非递减时间戳｜表模型重复时间戳夹具写入",
+  "nodeId": "Rn171Test.WriteTableDupsFixture",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜表模型重复时间戳夹具写入"
+ },
+ "TsFile-1498": {
+  "name": "非递减时间戳｜树模型重复时间戳夹具写入",
+  "nodeId": "Rn171Test.WriteTreeDupsFixture",
+  "automationType": "cpp",
+  "plmDescription": "非递减时间戳｜树模型重复时间戳夹具写入"
+ },
+ "TsFile-1499": {
+  "name": "C API 并行开关｜误用与边界参数校验",
+  "nodeId": "Rn177CapiExtTest.MisuseAndBounds",
+  "automationType": "cpp",
+  "plmDescription": "C API 并行开关｜误用与边界参数校验"
+ },
+ "TsFile-1500": {
+  "name": "C API 并行开关｜读写开关 set/get 持久化",
+  "nodeId": "Rn177CapiTest.ReadAndWriteSwitchesPersist",
+  "automationType": "cpp",
+  "plmDescription": "C API 并行开关｜读写开关 set/get 持久化"
+ },
+ "TsFile-1501": {
+  "name": "C API 并行开关｜线程数边界拒绝且保持原值",
+  "nodeId": "Rn177CapiTest.ThreadCountBoundsRejectedAndPreserved",
+  "automationType": "cpp",
+  "plmDescription": "C API 并行开关｜线程数边界拒绝且保持原值"
+ },
+ "TsFile-1502": {
+  "name": "C API 并行开关｜线程数与开关默认值",
+  "nodeId": "Rn177CapiTest.ThreadCountDefaultsAndSwitchDefaults",
+  "automationType": "cpp",
+  "plmDescription": "C API 并行开关｜线程数与开关默认值"
+ },
+ "TsFile-1503": {
+  "name": "C API 并行开关｜线程数合法边界与幂等",
+  "nodeId": "Rn177CapiTest.ThreadCountValidBoundsAndIdempotent",
+  "automationType": "cpp",
+  "plmDescription": "C API 并行开关｜线程数合法边界与幂等"
+ },
+ "TsFile-1504": {
+  "name": "并行读写扩展｜并发读取结果与源数据一致",
+  "nodeId": "Rn177ExtTest.ConcurrentReadersMatchSource",
+  "automationType": "cpp",
+  "plmDescription": "并行读写扩展｜并发读取结果与源数据一致"
+ },
+ "TsFile-1505": {
+  "name": "并行读写扩展｜并发写入与串行字节一致",
+  "nodeId": "Rn177ExtTest.ConcurrentWritersProduceSerialBytes",
+  "automationType": "cpp",
+  "plmDescription": "并行读写扩展｜并发写入与串行字节一致"
+ },
+ "TsFile-1506": {
+  "name": "并行读写扩展｜关闭并行后独立并发读",
+  "nodeId": "Rn177ExtTest.IndependentConcurrencyWithParallelOff",
+  "automationType": "cpp",
+  "plmDescription": "并行读写扩展｜关闭并行后独立并发读"
+ },
+ "TsFile-1507": {
+  "name": "并行读写扩展｜表模型逐列编码压缩组合",
+  "nodeId": "Rn177ExtTest.TablePerColumnEncodingCompression",
+  "automationType": "cpp",
+  "plmDescription": "并行读写扩展｜表模型逐列编码压缩组合"
+ },
+ "TsFile-1508": {
+  "name": "并行读写扩展｜并发读取下线程数边界",
+  "nodeId": "Rn177ExtTest.ThreadCountBoundsUnderConcurrentRead",
+  "automationType": "cpp",
+  "plmDescription": "并行读写扩展｜并发读取下线程数边界"
+ },
+ "TsFile-1509": {
+  "name": "并行读写扩展｜不同文件并发读写",
+  "nodeId": "Rn177ExtTest.WriterAndReadersOnDifferentFiles",
+  "automationType": "cpp",
+  "plmDescription": "并行读写扩展｜不同文件并发读写"
+ },
+ "TsFile-1510": {
+  "name": "NOT BETWEEN 过滤｜对齐多列对照组",
+  "nodeId": "Rn191Test.AlignedMultiColumnControl",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜对齐多列对照组"
+ },
+ "TsFile-1511": {
+  "name": "NOT BETWEEN 过滤｜窄时间窗口 BETWEEN",
+  "nodeId": "Rn191Test.NarrowTimeBetween",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜窄时间窗口 BETWEEN"
+ },
+ "TsFile-1512": {
+  "name": "NOT BETWEEN 过滤｜无过滤返回全部行",
+  "nodeId": "Rn191Test.NoFilterReturnsAllRows",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜无过滤返回全部行"
+ },
+ "TsFile-1513": {
+  "name": "NOT BETWEEN 过滤｜多页大小下 NOT BETWEEN",
+  "nodeId": "Rn191Test.NotBetweenAcrossPageSizes",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜多页大小下 NOT BETWEEN"
+ },
+ "TsFile-1514": {
+  "name": "NOT BETWEEN 过滤｜带空洞的 NOT IN",
+  "nodeId": "Rn191Test.NotInWithHoles",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜带空洞的 NOT IN"
+ },
+ "TsFile-1515": {
+  "name": "NOT BETWEEN 过滤｜串行与并行结果一致",
+  "nodeId": "Rn191Test.SerialAndParallelResultsAreConsistent",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜串行与并行结果一致"
+ },
+ "TsFile-1516": {
+  "name": "NOT BETWEEN 过滤｜单行页全过滤后 BETWEEN 命中",
+  "nodeId": "Rn191Test.SingleRowPagesFullyFilteredBetweenHits",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜单行页全过滤后 BETWEEN 命中"
+ },
+ "TsFile-1517": {
+  "name": "NOT BETWEEN 过滤｜单时间戳落在后续页",
+  "nodeId": "Rn191Test.SingleTimestampInLaterPage",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜单时间戳落在后续页"
+ },
+ "TsFile-1518": {
+  "name": "NOT BETWEEN 过滤｜仅首行命中",
+  "nodeId": "Rn191Test.TimeInFirstRowOnly",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜仅首行命中"
+ },
+ "TsFile-1519": {
+  "name": "NOT BETWEEN 过滤｜仅最后 Chunk 命中",
+  "nodeId": "Rn191Test.TimeInLastChunkOnly",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜仅最后 Chunk 命中"
+ },
+ "TsFile-1520": {
+  "name": "NOT BETWEEN 过滤｜无匹配返回空结果",
+  "nodeId": "Rn191Test.TimeInNoMatchReturnsEmpty",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜无匹配返回空结果"
+ },
+ "TsFile-1521": {
+  "name": "NOT BETWEEN 过滤｜跨全过滤页的稀疏 TimeIn",
+  "nodeId": "Rn191Test.TimeInSparseAcrossFullyFilteredPages",
+  "automationType": "cpp",
+  "plmDescription": "NOT BETWEEN 过滤｜跨全过滤页的稀疏 TimeIn"
+ },
+ "TsFile-1522": {
+  "name": "TsBlock 容量｜不小于行宽返回全部行",
+  "nodeId": "Rn192CapacityTest.CapacityAtOrAboveRowWidthReturnsAllRows",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜不小于行宽返回全部行"
+ },
+ "TsFile-1523": {
+  "name": "TsBlock 容量｜小于一行返回 E_INVALID_ARG 且不挂起",
+  "nodeId": "Rn192CapacityTest.CapacityBelowOneRowFailsWithoutHang",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜小于一行返回 E_INVALID_ARG 且不挂起"
+ },
+ "TsFile-1524": {
+  "name": "TsBlock 容量｜足够容量下的过滤查询",
+  "nodeId": "Rn192CapacityTest.FiltersWithSufficientCapacity",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜足够容量下的过滤查询"
+ },
+ "TsFile-1525": {
+  "name": "TsBlock 容量｜误用参数矩阵",
+  "nodeId": "Rn192CapacityTest.MisuseMatrix",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜误用参数矩阵"
+ },
+ "TsFile-1526": {
+  "name": "TsBlock 容量｜多列跨容量读取",
+  "nodeId": "Rn192CapacityTest.MultiFieldAcrossCapacities",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜多列跨容量读取"
+ },
+ "TsFile-1527": {
+  "name": "TsBlock 容量｜行模式与批模式结果一致",
+  "nodeId": "Rn192CapacityTest.RowAndBatchModesMatch",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜行模式与批模式结果一致"
+ },
+ "TsFile-1528": {
+  "name": "TsBlock 容量｜稀疏列返回 NULL",
+  "nodeId": "Rn192CapacityTest.SparseColumnsReturnNulls",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜稀疏列返回 NULL"
+ },
+ "TsFile-1529": {
+  "name": "TsBlock 容量｜字符串列跨容量读取",
+  "nodeId": "Rn192CapacityTest.StringFieldAcrossCapacities",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜字符串列跨容量读取"
+ },
+ "TsFile-1530": {
+  "name": "TsBlock 容量｜多数据类型大小容量读取",
+  "nodeId": "Rn192CapacityTest.ValueTypesWithSmallAndLargeCapacity",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜多数据类型大小容量读取"
+ },
+ "TsFile-1531": {
+  "name": "TsBlock 容量｜宽表小容量报错",
+  "nodeId": "Rn192CapacityTest.WideTableSmallCapacityFails",
+  "automationType": "cpp",
+  "plmDescription": "TsBlock 容量｜宽表小容量报错"
+ },
+ "TsFile-1532": {
+  "name": "C++ 畸形字典｜字典页字符串负长度被拒绝",
+  "nodeId": "Rn197MalformedTest.DictionaryPageNegativeLength",
+  "automationType": "cpp",
+  "plmDescription": "C++ 畸形字典｜字典页字符串负长度被拒绝"
+ },
+ "TsFile-1533": {
+  "name": "C++ 畸形字典｜测点名字符串负长度被拒绝",
+  "nodeId": "Rn197MalformedTest.MeasurementNameNegativeLength",
+  "automationType": "cpp",
+  "plmDescription": "C++ 畸形字典｜测点名字符串负长度被拒绝"
+ },
+ "TsFile-1534": {
+  "name": "C++ 畸形字典｜表名字符串负长度被拒绝",
+  "nodeId": "Rn197MalformedTest.TableNameNegativeLength",
+  "automationType": "cpp",
+  "plmDescription": "C++ 畸形字典｜表名字符串负长度被拒绝"
+ },
+ "TsFile-1535": {
+  "name": "多路径查询｜范围内无数据的测点保留类型化 NULL 列",
+  "nodeId": "Rn204MultiPathNullTest.EmptySeriesKeepsNullColumn",
+  "automationType": "cpp",
+  "plmDescription": "多路径查询｜范围内无数据的测点保留类型化 NULL 列"
+ },
+ "TsFile-1536": {
+  "name": "SPRINTZ 编码｜INT32 宽范围值读取一致",
+  "nodeId": "Rn211SprintzTest.Int32WideRangeValues",
+  "automationType": "cpp",
+  "plmDescription": "SPRINTZ 编码｜INT32 宽范围值读取一致"
+ },
+ "TsFile-1537": {
+  "name": "SPRINTZ 编码｜INT64 宽范围值读取一致",
+  "nodeId": "Rn211SprintzTest.Int64WideRangeValues",
+  "automationType": "cpp",
+  "plmDescription": "SPRINTZ 编码｜INT64 宽范围值读取一致"
+ },
+ "TsFile-1538": {
+  "name": "SPRINTZ 编码｜PLAIN 编码对照组",
+  "nodeId": "Rn211SprintzTest.PlainEncodingControl",
+  "automationType": "cpp",
+  "plmDescription": "SPRINTZ 编码｜PLAIN 编码对照组"
+ },
+ "TsFile-1539": {
+  "name": "超长列名｜1024 字节边界列名写入读回",
+  "nodeId": "Rn213LongColumnTest.BoundaryLengthsReadBack",
+  "automationType": "cpp",
+  "plmDescription": "超长列名｜1024 字节边界列名写入读回"
+ },
+ "TsFile-1540": {
+  "name": "超长列名｜CLI count 处理长列名",
+  "nodeId": "Rn213LongColumnTest.CliCountHandlesLongNames",
+  "automationType": "cpp",
+  "plmDescription": "超长列名｜CLI count 处理长列名"
  }
 }

@@ -372,12 +372,6 @@
   "TsFile-750": [
    "Utf8PathTest.LocalRandomAccessReadFileOpensUtf8Path"
   ],
-  "TsFile-662": [
-   "DatasetIndexCrossLangTest.OpensPythonIndexAndResolvesIds"
-  ],
-  "TsFile-663": [
-   "DatasetIndexCrossLangTest.RejectsDamagedIndexWithSpecificStatus"
-  ],
   "TsFile-791": [
    "RandomAccessReadContract.Case42BaselineMatchesPathReader"
   ],
@@ -392,6 +386,474 @@
   ],
   "TsFile-808": [
    "RandomAccessReadContract.Case60NonEofShortReadRecorded"
+  ],
+  "TsFile-1385": [
+   "AlpEncodingTest.AlignedLargeScaleRoundTrip"
+  ],
+  "TsFile-1386": [
+   "AlpEncodingTest.BlockBoundaryRows"
+  ],
+  "TsFile-1387": [
+   "AlpEncodingTest.CompressionMatrix"
+  ],
+  "TsFile-1388": [
+   "AlpEncodingTest.EncodingRecorded"
+  ],
+  "TsFile-1389": [
+   "AlpEncodingTest.HighEntropyFallsBackToPlain"
+  ],
+  "TsFile-1390": [
+   "AlpEncodingTest.MixedAlignedAndNonAligned"
+  ],
+  "TsFile-1391": [
+   "AlpEncodingTest.MultiPageAndChunkGroups"
+  ],
+  "TsFile-1392": [
+   "AlpEncodingTest.NonAlignedLargeScaleRoundTrip"
+  ],
+  "TsFile-1393": [
+   "AlpEncodingTest.NonAsciiDeviceAndMeasurement"
+  ],
+  "TsFile-1394": [
+   "AlpEncodingTest.NonAsciiTableAndColumns"
+  ],
+  "TsFile-1395": [
+   "AlpEncodingTest.ReadsPythonFixtureTwice"
+  ],
+  "TsFile-1396": [
+   "AlpEncodingTest.ReadsPythonWrittenAlp"
+  ],
+  "TsFile-1397": [
+   "AlpEncodingTest.SpecialValuesBitExact"
+  ],
+  "TsFile-1398": [
+   "AlpEncodingTest.TableCompressionMatrix"
+  ],
+  "TsFile-1399": [
+   "AlpEncodingTest.TableMultiDeviceMultiChunk"
+  ],
+  "TsFile-1400": [
+   "AlpEncodingTest.TableQueryByRowConsistency"
+  ],
+  "TsFile-1401": [
+   "AlpEncodingTest.TableWideLargeScale"
+  ],
+  "TsFile-1402": [
+   "AlpErrorTest.InvalidGlobalEncodingRejected"
+  ],
+  "TsFile-1403": [
+   "AlpErrorTest.NonFloatTypeWithAlpReportsError"
+  ],
+  "TsFile-1404": [
+   "AlpErrorTest.RegisterNonFloatAlp"
+  ],
+  "TsFile-1405": [
+   "AlpJavaFixtureTest.GenerateJavaCompatFixture"
+  ],
+  "TsFile-1406": [
+   "AlpSecurityTest.CorruptFileReadRejected"
+  ],
+  "TsFile-1407": [
+   "AlpSecurityTest.CorruptHeadersRejected"
+  ],
+  "TsFile-1408": [
+   "AlpSecurityTest.MalformedCleanUnderAsan"
+  ],
+  "TsFile-1409": [
+   "AlpSecurityTest.TruncatedPagesRejected"
+  ],
+  "TsFile-1410": [
+   "CliCountTest.CountFieldsAndEntitySemantics"
+  ],
+  "TsFile-1411": [
+   "CliCountTest.EmptyTableAndOptionRejection"
+  ],
+  "TsFile-1412": [
+   "CliExportTest.ForceReplaceAndSameFileGuard"
+  ],
+  "TsFile-1413": [
+   "CliExportTest.MultiObjectDirAndForceRejection"
+  ],
+  "TsFile-1414": [
+   "CliExportTest.MultiObjectFirstErrorStops"
+  ],
+  "TsFile-1415": [
+   "CliExportTest.MultiObjectManifestComplete"
+  ],
+  "TsFile-1416": [
+   "CliExportTest.MultiObjectPreflightNoSideEffects"
+  ],
+  "TsFile-1417": [
+   "CliExportTest.RequiredAndUnsupportedOptions"
+  ],
+  "TsFile-1418": [
+   "CliExportTest.SingleObjectMatchesCatBytewise"
+  ],
+  "TsFile-1419": [
+   "CliExportTest.ZeroRowCommitAndOffsetOverflow"
+  ],
+  "TsFile-1420": [
+   "CliFormatTest.CsvLeadingBackslashRule"
+  ],
+  "TsFile-1421": [
+   "CliFormatTest.CsvNullLiteralRoundTrip"
+  ],
+  "TsFile-1422": [
+   "CliFormatTest.CsvRfc4180NullAndTypeContract"
+  ],
+  "TsFile-1423": [
+   "CliFormatTest.DefaultFormatAndNoInference"
+  ],
+  "TsFile-1424": [
+   "CliFormatTest.NdjsonObjectAndTypeContract"
+  ],
+  "TsFile-1425": [
+   "CliFormatTest.TableHeaderZeroRowAndLongValue"
+  ],
+  "TsFile-1426": [
+   "CliFormatTest.TableVisibleEscapingContract"
+  ],
+  "TsFile-1427": [
+   "CliFormatTest.ThreeFormatsAreEquivalent"
+  ],
+  "TsFile-1428": [
+   "CliInteropTest.CliOutputReadByCppSdk"
+  ],
+  "TsFile-1429": [
+   "CliMetaTest.LsListsObjectsInNativeOrder"
+  ],
+  "TsFile-1430": [
+   "CliMetaTest.LsRejectsScopeAndBadInput"
+  ],
+  "TsFile-1431": [
+   "CliMetaTest.MetaFieldsMatchFileTruth"
+  ],
+  "TsFile-1432": [
+   "CliMetaTest.MetaRejectsScopeAndFailsOnBadInput"
+  ],
+  "TsFile-1433": [
+   "CliRowReadTest.CatReadsAllMatchingRows"
+  ],
+  "TsFile-1434": [
+   "CliRowReadTest.EmptyFileZeroRowContracts"
+  ],
+  "TsFile-1435": [
+   "CliRowReadTest.HeadDefaultLimitAndPrefix"
+  ],
+  "TsFile-1436": [
+   "CliRowReadTest.MeasurementProjectionRules"
+  ],
+  "TsFile-1437": [
+   "CliRowReadTest.OffsetLimitBoundaries"
+  ],
+  "TsFile-1438": [
+   "CliRowReadTest.ResultColumnRules"
+  ],
+  "TsFile-1439": [
+   "CliRowReadTest.ScopeOptionalOnlyForSingleObject"
+  ],
+  "TsFile-1440": [
+   "CliRowReadTest.SigpipeReturnsExecutionError"
+  ],
+  "TsFile-1441": [
+   "CliRowReadTest.TagMatchRequiredAndCombine"
+  ],
+  "TsFile-1442": [
+   "CliRowReadTest.TagNullEmptyAndLiteralNull"
+  ],
+  "TsFile-1443": [
+   "CliRowReadTest.TagPredicateSemantics"
+  ],
+  "TsFile-1444": [
+   "CliRowReadTest.TagRegexpValidation"
+  ],
+  "TsFile-1445": [
+   "CliRowReadTest.TimeRangeInclusiveAndLexical"
+  ],
+  "TsFile-1446": [
+   "CliSafetyTest.CatStreamsWithBoundedMemory"
+  ],
+  "TsFile-1447": [
+   "CliSafetyTest.DataIsNeverExecuted"
+  ],
+  "TsFile-1448": [
+   "CliSafetyTest.InvalidUtf8IdentifierHandling"
+  ],
+  "TsFile-1449": [
+   "CliSafetyTest.SourceReadOnlyAndNoTempResidue"
+  ],
+  "TsFile-1450": [
+   "CliSafetyTest.SpecialFilesAndIdentityChecks"
+  ],
+  "TsFile-1451": [
+   "CliSchemaTest.ColumnSelectionAndCategoryRules"
+  ],
+  "TsFile-1452": [
+   "CliSchemaTest.NameMatchingAndCanonicalNames"
+  ],
+  "TsFile-1453": [
+   "CliSchemaTest.SevenFieldContractMatchesWriter"
+  ],
+  "TsFile-1454": [
+   "CliSketchTest.OutputOptionAtomicity"
+  ],
+  "TsFile-1455": [
+   "CliSketchTest.PrintsCompletePhysicalLayout"
+  ],
+  "TsFile-1456": [
+   "CliSketchTest.TableModelSketchOutputShape"
+  ],
+  "TsFile-1457": [
+   "CliStatsTest.NullCountIsAlwaysNumeric"
+  ],
+  "TsFile-1458": [
+   "CliStatsTest.StatsFieldsAndEntitySplit"
+  ],
+  "TsFile-1459": [
+   "CliStatsTest.StatsSourceAndValueCorrectness"
+  ],
+  "TsFile-1460": [
+   "CliStatsTest.TypeSupportMatrix"
+  ],
+  "TsFile-1461": [
+   "CliSurfaceTest.ExitCodeMatrix"
+  ],
+  "TsFile-1462": [
+   "CliSurfaceTest.FilePathMustBeLastPositional"
+  ],
+  "TsFile-1463": [
+   "CliSurfaceTest.HelpIsStandaloneAndScoped"
+  ],
+  "TsFile-1464": [
+   "CliSurfaceTest.ModelDetectionAndScopeRules"
+  ],
+  "TsFile-1465": [
+   "CliSurfaceTest.NoArgsAndUnknownCommandUsageError"
+  ],
+  "TsFile-1466": [
+   "CliSurfaceTest.NonPureModelRejected"
+  ],
+  "TsFile-1467": [
+   "CliSurfaceTest.SingletonOptionRepeatsAreErrors"
+  ],
+  "TsFile-1468": [
+   "CliSurfaceTest.VersionLineContract"
+  ],
+  "TsFile-1469": [
+   "CliWriteTest.HeaderShapeErrorsBeforeData"
+  ],
+  "TsFile-1470": [
+   "CliWriteTest.ImportRoundTripWithReadBack"
+  ],
+  "TsFile-1471": [
+   "CliWriteTest.InputSourceRules"
+  ],
+  "TsFile-1472": [
+   "CliWriteTest.StrictCsvSyntax"
+  ],
+  "TsFile-1473": [
+   "CliWriteTest.StructureDeclarationRules"
+  ],
+  "TsFile-1474": [
+   "CliWriteTest.TargetProtectionAndVerbose"
+  ],
+  "TsFile-1475": [
+   "CliWriteTest.TimestampMonotonicPerEntity"
+  ],
+  "TsFile-1476": [
+   "CliWriteTest.TypePhysicalOverrides"
+  ],
+  "TsFile-1477": [
+   "CliWriteTest.ZeroTagAndNullEntities"
+  ],
+  "TsFile-1478": [
+   "RleMalformedInputTest.FloatDoubleMalformedRejected"
+  ],
+  "TsFile-1479": [
+   "RleMalformedInputTest.Int32MalformedBatchRejected"
+  ],
+  "TsFile-1480": [
+   "RleMalformedInputTest.Int32MalformedScalarRejected"
+  ],
+  "TsFile-1481": [
+   "RleMalformedInputTest.Int64MalformedBatchRejected"
+  ],
+  "TsFile-1482": [
+   "RleMalformedInputTest.Int64MalformedScalarRejected"
+  ],
+  "TsFile-1483": [
+   "RleMalformedInputTest.ValidRleRoundTripStillWorks"
+  ],
+  "TsFile-1484": [
+   "Rn170JavaNonAsciiCrossLang.CppReadsJavaWrittenNonAsciiTree"
+  ],
+  "TsFile-1485": [
+   "Rn171Test.BatchWrite"
+  ],
+  "TsFile-1486": [
+   "Rn171Test.FileProperty"
+  ],
+  "TsFile-1487": [
+   "Rn171Test.RejectDecreasing"
+  ],
+  "TsFile-1488": [
+   "Rn171Test.RejectSideEffects"
+  ],
+  "TsFile-1489": [
+   "Rn171Test.ReopenAppend"
+  ],
+  "TsFile-1490": [
+   "Rn171Test.ReopenAppendDisabled"
+  ],
+  "TsFile-1491": [
+   "Rn171Test.SinglePointWrite"
+  ],
+  "TsFile-1492": [
+   "Rn171Test.TableLargeScale"
+  ],
+  "TsFile-1493": [
+   "Rn171Test.TableMixedTimestamps"
+  ],
+  "TsFile-1494": [
+   "Rn171Test.TabletInternalDecreasing"
+  ],
+  "TsFile-1495": [
+   "Rn171Test.TreeAlignedLargeScale"
+  ],
+  "TsFile-1496": [
+   "Rn171Test.TreeNonAlignedLargeScale"
+  ],
+  "TsFile-1497": [
+   "Rn171Test.WriteTableDupsFixture"
+  ],
+  "TsFile-1498": [
+   "Rn171Test.WriteTreeDupsFixture"
+  ],
+  "TsFile-1499": [
+   "Rn177CapiExtTest.MisuseAndBounds"
+  ],
+  "TsFile-1500": [
+   "Rn177CapiTest.ReadAndWriteSwitchesPersist"
+  ],
+  "TsFile-1501": [
+   "Rn177CapiTest.ThreadCountBoundsRejectedAndPreserved"
+  ],
+  "TsFile-1502": [
+   "Rn177CapiTest.ThreadCountDefaultsAndSwitchDefaults"
+  ],
+  "TsFile-1503": [
+   "Rn177CapiTest.ThreadCountValidBoundsAndIdempotent"
+  ],
+  "TsFile-1504": [
+   "Rn177ExtTest.ConcurrentReadersMatchSource"
+  ],
+  "TsFile-1505": [
+   "Rn177ExtTest.ConcurrentWritersProduceSerialBytes"
+  ],
+  "TsFile-1506": [
+   "Rn177ExtTest.IndependentConcurrencyWithParallelOff"
+  ],
+  "TsFile-1507": [
+   "Rn177ExtTest.TablePerColumnEncodingCompression"
+  ],
+  "TsFile-1508": [
+   "Rn177ExtTest.ThreadCountBoundsUnderConcurrentRead"
+  ],
+  "TsFile-1509": [
+   "Rn177ExtTest.WriterAndReadersOnDifferentFiles"
+  ],
+  "TsFile-1510": [
+   "Rn191Test.AlignedMultiColumnControl"
+  ],
+  "TsFile-1511": [
+   "Rn191Test.NarrowTimeBetween"
+  ],
+  "TsFile-1512": [
+   "Rn191Test.NoFilterReturnsAllRows"
+  ],
+  "TsFile-1513": [
+   "Rn191Test.NotBetweenAcrossPageSizes"
+  ],
+  "TsFile-1514": [
+   "Rn191Test.NotInWithHoles"
+  ],
+  "TsFile-1515": [
+   "Rn191Test.SerialAndParallelResultsAreConsistent"
+  ],
+  "TsFile-1516": [
+   "Rn191Test.SingleRowPagesFullyFilteredBetweenHits"
+  ],
+  "TsFile-1517": [
+   "Rn191Test.SingleTimestampInLaterPage"
+  ],
+  "TsFile-1518": [
+   "Rn191Test.TimeInFirstRowOnly"
+  ],
+  "TsFile-1519": [
+   "Rn191Test.TimeInLastChunkOnly"
+  ],
+  "TsFile-1520": [
+   "Rn191Test.TimeInNoMatchReturnsEmpty"
+  ],
+  "TsFile-1521": [
+   "Rn191Test.TimeInSparseAcrossFullyFilteredPages"
+  ],
+  "TsFile-1522": [
+   "Rn192CapacityTest.CapacityAtOrAboveRowWidthReturnsAllRows"
+  ],
+  "TsFile-1523": [
+   "Rn192CapacityTest.CapacityBelowOneRowFailsWithoutHang"
+  ],
+  "TsFile-1524": [
+   "Rn192CapacityTest.FiltersWithSufficientCapacity"
+  ],
+  "TsFile-1525": [
+   "Rn192CapacityTest.MisuseMatrix"
+  ],
+  "TsFile-1526": [
+   "Rn192CapacityTest.MultiFieldAcrossCapacities"
+  ],
+  "TsFile-1527": [
+   "Rn192CapacityTest.RowAndBatchModesMatch"
+  ],
+  "TsFile-1528": [
+   "Rn192CapacityTest.SparseColumnsReturnNulls"
+  ],
+  "TsFile-1529": [
+   "Rn192CapacityTest.StringFieldAcrossCapacities"
+  ],
+  "TsFile-1530": [
+   "Rn192CapacityTest.ValueTypesWithSmallAndLargeCapacity"
+  ],
+  "TsFile-1531": [
+   "Rn192CapacityTest.WideTableSmallCapacityFails"
+  ],
+  "TsFile-1532": [
+   "Rn197MalformedTest.DictionaryPageNegativeLength"
+  ],
+  "TsFile-1533": [
+   "Rn197MalformedTest.MeasurementNameNegativeLength"
+  ],
+  "TsFile-1534": [
+   "Rn197MalformedTest.TableNameNegativeLength"
+  ],
+  "TsFile-1535": [
+   "Rn204MultiPathNullTest.EmptySeriesKeepsNullColumn"
+  ],
+  "TsFile-1536": [
+   "Rn211SprintzTest.Int32WideRangeValues"
+  ],
+  "TsFile-1537": [
+   "Rn211SprintzTest.Int64WideRangeValues"
+  ],
+  "TsFile-1538": [
+   "Rn211SprintzTest.PlainEncodingControl"
+  ],
+  "TsFile-1539": [
+   "Rn213LongColumnTest.BoundaryLengthsReadBack"
+  ],
+  "TsFile-1540": [
+   "Rn213LongColumnTest.CliCountHandlesLongNames"
   ]
  },
  "revmap": {
@@ -519,13 +981,167 @@
   "CWrapperTest.FileReadBackendConfigurationRoundTripsAndValidates": "TsFile-748",
   "TsFileReaderTest.ReadsThroughRandomAccessReadFile": "TsFile-749",
   "Utf8PathTest.LocalRandomAccessReadFileOpensUtf8Path": "TsFile-750",
-  "DatasetIndexCrossLangTest.OpensPythonIndexAndResolvesIds": "TsFile-662",
-  "DatasetIndexCrossLangTest.RejectsDamagedIndexWithSpecificStatus": "TsFile-663",
   "RandomAccessReadContract.Case42BaselineMatchesPathReader": "TsFile-791",
   "RandomAccessReadContract.Case43ShortReadFilledInternally": "TsFile-792",
   "RandomAccessReadContract.Case44CrossInterfaceJson": "TsFile-793",
   "RandomAccessReadContract.Case59ConcurrentReadsThreadSafe": "TsFile-807",
-  "RandomAccessReadContract.Case60NonEofShortReadRecorded": "TsFile-808"
+  "RandomAccessReadContract.Case60NonEofShortReadRecorded": "TsFile-808",
+  "AlpEncodingTest.AlignedLargeScaleRoundTrip": "TsFile-1385",
+  "AlpEncodingTest.BlockBoundaryRows": "TsFile-1386",
+  "AlpEncodingTest.CompressionMatrix": "TsFile-1387",
+  "AlpEncodingTest.EncodingRecorded": "TsFile-1388",
+  "AlpEncodingTest.HighEntropyFallsBackToPlain": "TsFile-1389",
+  "AlpEncodingTest.MixedAlignedAndNonAligned": "TsFile-1390",
+  "AlpEncodingTest.MultiPageAndChunkGroups": "TsFile-1391",
+  "AlpEncodingTest.NonAlignedLargeScaleRoundTrip": "TsFile-1392",
+  "AlpEncodingTest.NonAsciiDeviceAndMeasurement": "TsFile-1393",
+  "AlpEncodingTest.NonAsciiTableAndColumns": "TsFile-1394",
+  "AlpEncodingTest.ReadsPythonFixtureTwice": "TsFile-1395",
+  "AlpEncodingTest.ReadsPythonWrittenAlp": "TsFile-1396",
+  "AlpEncodingTest.SpecialValuesBitExact": "TsFile-1397",
+  "AlpEncodingTest.TableCompressionMatrix": "TsFile-1398",
+  "AlpEncodingTest.TableMultiDeviceMultiChunk": "TsFile-1399",
+  "AlpEncodingTest.TableQueryByRowConsistency": "TsFile-1400",
+  "AlpEncodingTest.TableWideLargeScale": "TsFile-1401",
+  "AlpErrorTest.InvalidGlobalEncodingRejected": "TsFile-1402",
+  "AlpErrorTest.NonFloatTypeWithAlpReportsError": "TsFile-1403",
+  "AlpErrorTest.RegisterNonFloatAlp": "TsFile-1404",
+  "AlpJavaFixtureTest.GenerateJavaCompatFixture": "TsFile-1405",
+  "AlpSecurityTest.CorruptFileReadRejected": "TsFile-1406",
+  "AlpSecurityTest.CorruptHeadersRejected": "TsFile-1407",
+  "AlpSecurityTest.MalformedCleanUnderAsan": "TsFile-1408",
+  "AlpSecurityTest.TruncatedPagesRejected": "TsFile-1409",
+  "CliCountTest.CountFieldsAndEntitySemantics": "TsFile-1410",
+  "CliCountTest.EmptyTableAndOptionRejection": "TsFile-1411",
+  "CliExportTest.ForceReplaceAndSameFileGuard": "TsFile-1412",
+  "CliExportTest.MultiObjectDirAndForceRejection": "TsFile-1413",
+  "CliExportTest.MultiObjectFirstErrorStops": "TsFile-1414",
+  "CliExportTest.MultiObjectManifestComplete": "TsFile-1415",
+  "CliExportTest.MultiObjectPreflightNoSideEffects": "TsFile-1416",
+  "CliExportTest.RequiredAndUnsupportedOptions": "TsFile-1417",
+  "CliExportTest.SingleObjectMatchesCatBytewise": "TsFile-1418",
+  "CliExportTest.ZeroRowCommitAndOffsetOverflow": "TsFile-1419",
+  "CliFormatTest.CsvLeadingBackslashRule": "TsFile-1420",
+  "CliFormatTest.CsvNullLiteralRoundTrip": "TsFile-1421",
+  "CliFormatTest.CsvRfc4180NullAndTypeContract": "TsFile-1422",
+  "CliFormatTest.DefaultFormatAndNoInference": "TsFile-1423",
+  "CliFormatTest.NdjsonObjectAndTypeContract": "TsFile-1424",
+  "CliFormatTest.TableHeaderZeroRowAndLongValue": "TsFile-1425",
+  "CliFormatTest.TableVisibleEscapingContract": "TsFile-1426",
+  "CliFormatTest.ThreeFormatsAreEquivalent": "TsFile-1427",
+  "CliInteropTest.CliOutputReadByCppSdk": "TsFile-1428",
+  "CliMetaTest.LsListsObjectsInNativeOrder": "TsFile-1429",
+  "CliMetaTest.LsRejectsScopeAndBadInput": "TsFile-1430",
+  "CliMetaTest.MetaFieldsMatchFileTruth": "TsFile-1431",
+  "CliMetaTest.MetaRejectsScopeAndFailsOnBadInput": "TsFile-1432",
+  "CliRowReadTest.CatReadsAllMatchingRows": "TsFile-1433",
+  "CliRowReadTest.EmptyFileZeroRowContracts": "TsFile-1434",
+  "CliRowReadTest.HeadDefaultLimitAndPrefix": "TsFile-1435",
+  "CliRowReadTest.MeasurementProjectionRules": "TsFile-1436",
+  "CliRowReadTest.OffsetLimitBoundaries": "TsFile-1437",
+  "CliRowReadTest.ResultColumnRules": "TsFile-1438",
+  "CliRowReadTest.ScopeOptionalOnlyForSingleObject": "TsFile-1439",
+  "CliRowReadTest.SigpipeReturnsExecutionError": "TsFile-1440",
+  "CliRowReadTest.TagMatchRequiredAndCombine": "TsFile-1441",
+  "CliRowReadTest.TagNullEmptyAndLiteralNull": "TsFile-1442",
+  "CliRowReadTest.TagPredicateSemantics": "TsFile-1443",
+  "CliRowReadTest.TagRegexpValidation": "TsFile-1444",
+  "CliRowReadTest.TimeRangeInclusiveAndLexical": "TsFile-1445",
+  "CliSafetyTest.CatStreamsWithBoundedMemory": "TsFile-1446",
+  "CliSafetyTest.DataIsNeverExecuted": "TsFile-1447",
+  "CliSafetyTest.InvalidUtf8IdentifierHandling": "TsFile-1448",
+  "CliSafetyTest.SourceReadOnlyAndNoTempResidue": "TsFile-1449",
+  "CliSafetyTest.SpecialFilesAndIdentityChecks": "TsFile-1450",
+  "CliSchemaTest.ColumnSelectionAndCategoryRules": "TsFile-1451",
+  "CliSchemaTest.NameMatchingAndCanonicalNames": "TsFile-1452",
+  "CliSchemaTest.SevenFieldContractMatchesWriter": "TsFile-1453",
+  "CliSketchTest.OutputOptionAtomicity": "TsFile-1454",
+  "CliSketchTest.PrintsCompletePhysicalLayout": "TsFile-1455",
+  "CliSketchTest.TableModelSketchOutputShape": "TsFile-1456",
+  "CliStatsTest.NullCountIsAlwaysNumeric": "TsFile-1457",
+  "CliStatsTest.StatsFieldsAndEntitySplit": "TsFile-1458",
+  "CliStatsTest.StatsSourceAndValueCorrectness": "TsFile-1459",
+  "CliStatsTest.TypeSupportMatrix": "TsFile-1460",
+  "CliSurfaceTest.ExitCodeMatrix": "TsFile-1461",
+  "CliSurfaceTest.FilePathMustBeLastPositional": "TsFile-1462",
+  "CliSurfaceTest.HelpIsStandaloneAndScoped": "TsFile-1463",
+  "CliSurfaceTest.ModelDetectionAndScopeRules": "TsFile-1464",
+  "CliSurfaceTest.NoArgsAndUnknownCommandUsageError": "TsFile-1465",
+  "CliSurfaceTest.NonPureModelRejected": "TsFile-1466",
+  "CliSurfaceTest.SingletonOptionRepeatsAreErrors": "TsFile-1467",
+  "CliSurfaceTest.VersionLineContract": "TsFile-1468",
+  "CliWriteTest.HeaderShapeErrorsBeforeData": "TsFile-1469",
+  "CliWriteTest.ImportRoundTripWithReadBack": "TsFile-1470",
+  "CliWriteTest.InputSourceRules": "TsFile-1471",
+  "CliWriteTest.StrictCsvSyntax": "TsFile-1472",
+  "CliWriteTest.StructureDeclarationRules": "TsFile-1473",
+  "CliWriteTest.TargetProtectionAndVerbose": "TsFile-1474",
+  "CliWriteTest.TimestampMonotonicPerEntity": "TsFile-1475",
+  "CliWriteTest.TypePhysicalOverrides": "TsFile-1476",
+  "CliWriteTest.ZeroTagAndNullEntities": "TsFile-1477",
+  "RleMalformedInputTest.FloatDoubleMalformedRejected": "TsFile-1478",
+  "RleMalformedInputTest.Int32MalformedBatchRejected": "TsFile-1479",
+  "RleMalformedInputTest.Int32MalformedScalarRejected": "TsFile-1480",
+  "RleMalformedInputTest.Int64MalformedBatchRejected": "TsFile-1481",
+  "RleMalformedInputTest.Int64MalformedScalarRejected": "TsFile-1482",
+  "RleMalformedInputTest.ValidRleRoundTripStillWorks": "TsFile-1483",
+  "Rn170JavaNonAsciiCrossLang.CppReadsJavaWrittenNonAsciiTree": "TsFile-1484",
+  "Rn171Test.BatchWrite": "TsFile-1485",
+  "Rn171Test.FileProperty": "TsFile-1486",
+  "Rn171Test.RejectDecreasing": "TsFile-1487",
+  "Rn171Test.RejectSideEffects": "TsFile-1488",
+  "Rn171Test.ReopenAppend": "TsFile-1489",
+  "Rn171Test.ReopenAppendDisabled": "TsFile-1490",
+  "Rn171Test.SinglePointWrite": "TsFile-1491",
+  "Rn171Test.TableLargeScale": "TsFile-1492",
+  "Rn171Test.TableMixedTimestamps": "TsFile-1493",
+  "Rn171Test.TabletInternalDecreasing": "TsFile-1494",
+  "Rn171Test.TreeAlignedLargeScale": "TsFile-1495",
+  "Rn171Test.TreeNonAlignedLargeScale": "TsFile-1496",
+  "Rn171Test.WriteTableDupsFixture": "TsFile-1497",
+  "Rn171Test.WriteTreeDupsFixture": "TsFile-1498",
+  "Rn177CapiExtTest.MisuseAndBounds": "TsFile-1499",
+  "Rn177CapiTest.ReadAndWriteSwitchesPersist": "TsFile-1500",
+  "Rn177CapiTest.ThreadCountBoundsRejectedAndPreserved": "TsFile-1501",
+  "Rn177CapiTest.ThreadCountDefaultsAndSwitchDefaults": "TsFile-1502",
+  "Rn177CapiTest.ThreadCountValidBoundsAndIdempotent": "TsFile-1503",
+  "Rn177ExtTest.ConcurrentReadersMatchSource": "TsFile-1504",
+  "Rn177ExtTest.ConcurrentWritersProduceSerialBytes": "TsFile-1505",
+  "Rn177ExtTest.IndependentConcurrencyWithParallelOff": "TsFile-1506",
+  "Rn177ExtTest.TablePerColumnEncodingCompression": "TsFile-1507",
+  "Rn177ExtTest.ThreadCountBoundsUnderConcurrentRead": "TsFile-1508",
+  "Rn177ExtTest.WriterAndReadersOnDifferentFiles": "TsFile-1509",
+  "Rn191Test.AlignedMultiColumnControl": "TsFile-1510",
+  "Rn191Test.NarrowTimeBetween": "TsFile-1511",
+  "Rn191Test.NoFilterReturnsAllRows": "TsFile-1512",
+  "Rn191Test.NotBetweenAcrossPageSizes": "TsFile-1513",
+  "Rn191Test.NotInWithHoles": "TsFile-1514",
+  "Rn191Test.SerialAndParallelResultsAreConsistent": "TsFile-1515",
+  "Rn191Test.SingleRowPagesFullyFilteredBetweenHits": "TsFile-1516",
+  "Rn191Test.SingleTimestampInLaterPage": "TsFile-1517",
+  "Rn191Test.TimeInFirstRowOnly": "TsFile-1518",
+  "Rn191Test.TimeInLastChunkOnly": "TsFile-1519",
+  "Rn191Test.TimeInNoMatchReturnsEmpty": "TsFile-1520",
+  "Rn191Test.TimeInSparseAcrossFullyFilteredPages": "TsFile-1521",
+  "Rn192CapacityTest.CapacityAtOrAboveRowWidthReturnsAllRows": "TsFile-1522",
+  "Rn192CapacityTest.CapacityBelowOneRowFailsWithoutHang": "TsFile-1523",
+  "Rn192CapacityTest.FiltersWithSufficientCapacity": "TsFile-1524",
+  "Rn192CapacityTest.MisuseMatrix": "TsFile-1525",
+  "Rn192CapacityTest.MultiFieldAcrossCapacities": "TsFile-1526",
+  "Rn192CapacityTest.RowAndBatchModesMatch": "TsFile-1527",
+  "Rn192CapacityTest.SparseColumnsReturnNulls": "TsFile-1528",
+  "Rn192CapacityTest.StringFieldAcrossCapacities": "TsFile-1529",
+  "Rn192CapacityTest.ValueTypesWithSmallAndLargeCapacity": "TsFile-1530",
+  "Rn192CapacityTest.WideTableSmallCapacityFails": "TsFile-1531",
+  "Rn197MalformedTest.DictionaryPageNegativeLength": "TsFile-1532",
+  "Rn197MalformedTest.MeasurementNameNegativeLength": "TsFile-1533",
+  "Rn197MalformedTest.TableNameNegativeLength": "TsFile-1534",
+  "Rn204MultiPathNullTest.EmptySeriesKeepsNullColumn": "TsFile-1535",
+  "Rn211SprintzTest.Int32WideRangeValues": "TsFile-1536",
+  "Rn211SprintzTest.Int64WideRangeValues": "TsFile-1537",
+  "Rn211SprintzTest.PlainEncodingControl": "TsFile-1538",
+  "Rn213LongColumnTest.BoundaryLengthsReadBack": "TsFile-1539",
+  "Rn213LongColumnTest.CliCountHandlesLongNames": "TsFile-1540"
  },
  "aliases": {
   "Cpp-Table-001": [
